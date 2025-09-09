@@ -1,0 +1,2 @@
+# genAI
+legal document analyser
